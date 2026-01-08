@@ -1,0 +1,250 @@
+.technology {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("../../../public/technology/background-technology-mobile.jpg");
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+  animation: fadeIn 1s ease-out both;
+}
+
+.tech-container {
+  padding: 2.4rem 2.4rem 4.8rem 2.4rem;
+  padding-top: calc(8.8rem + 2.4rem);
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4rem;
+}
+
+.tech-heading__title {
+  color: var(--primary-white);
+  font-family: "Barlow", sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 15%;
+  text-align: center;
+  font-weight: normal;
+  animation: fadeInSlide 0.8s ease-out 0.1s both;
+}
+
+.title-number {
+  font-weight: bold;
+  color: #585a62;
+  margin-right: 2.4rem;
+}
+
+.tech-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 2.4rem;
+  margin-left: -5%;
+  margin-right: -20%;
+  width: calc(100% + 4.8rem);
+  animation: fadeInScale 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+.tech-image img {
+  width: 120%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
+
+.tech-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  text-align: center;
+  color: var(--primary-white);
+  animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.2s both;
+}
+
+.tech-detail {
+  display: flex;
+  flex-direction: column;
+}
+
+.tech-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.number-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.6rem;
+  margin-bottom: 2.4rem;
+}
+
+.tech-number {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: transparent;
+  color: var(--primary-white);
+  font-size: 1.6rem;
+  font-family: "Bellefair", sans-serif;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-number:hover {
+  border-color: var(--primary-white);
+}
+
+.tech-number.active {
+  background-color: var(--primary-white);
+  color: var(--primary-blue-900);
+  border-color: var(--primary-white);
+}
+
+.tech-title {
+  font-size: 1.4rem;
+  font-family: "Barlow", sans-serif;
+  color: var(--primary-blue-300);
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+
+.tech-device {
+  font-size: 2.4rem;
+  font-family: "Bellefair", sans-serif;
+  font-weight: normal;
+  color: var(--primary-white);
+  text-transform: uppercase;
+  margin-bottom: 1.6rem;
+}
+
+.tech-desc {
+  font-size: 1.5rem;
+  font-family: "Barlow", sans-serif;
+  line-height: 180%;
+  color: var(--primary-blue-300);
+}
+
+/* Small (sm) - Phones ngang (≥576px) */
+@media (min-width: 576px) {
+  .technology {
+    background-image: url("../../../public/technology/background-technology-tablet.jpg");
+    height: 100%;
+  }
+
+  .tech-image img {
+    width: 150%;
+  }
+}
+
+/* Medium (md) - Tablets (≥768px) */
+@media (min-width: 768px) {
+  .tech-heading__title {
+    text-align: start;
+    font-size: 2rem;
+  }
+
+  .tech-container {
+    padding: 4rem;
+    padding-top: calc(8.8rem + 4rem);
+    gap: 3.2rem;
+  }
+
+  .tech-image {
+    width: 150%;
+    margin-left: -20%;
+  }
+
+  .tech-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .tech-number {
+    width: 5.6rem;
+    height: 5.6rem;
+    font-size: 2.4rem;
+  }
+
+  .tech-device {
+    font-size: 4rem;
+  }
+
+  .tech-desc {
+    font-size: 1.6rem;
+  }
+}
+
+/* Large (lg) - Desktops nhỏ (≥992px) */
+@media (min-width: 992px) {
+  .technology {
+    background-image: url("../../../public/technology/background-technology-desktop.jpg");
+  }
+
+  .tech-info {
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 8rem;
+    text-align: start;
+    padding-left: 0;
+    padding-right: 4rem;
+  }
+
+  .tech-image {
+    width: 200%;
+    margin-left: 0%;
+    margin-right: -30%;
+  }
+
+  .tech-detail {
+    flex-direction: row;
+  }
+
+  .tech-content {
+    flex: 1;
+  }
+
+  .number-container {
+    flex-direction: column;
+    gap: 3.2rem;
+    margin-bottom: 0;
+    width: auto;
+  }
+
+  .tech-number {
+    width: 8rem;
+    height: 8rem;
+    font-size: 3.2rem;
+  }
+
+  .tech-title {
+    font-size: 1.6rem;
+  }
+
+  .tech-device {
+    font-size: 5.6rem;
+  }
+
+  .tech-desc {
+    font-size: 1.8rem;
+  }
+}
+
+/* Extra Large (xl) - Desktops lớn (≥1200px) */
+@media (min-width: 1200px) {
+  .tech-image img {
+    max-height: 600px;
+  }
+}
+
+/* Extra Extra Large (xxl) - Màn hình lớn (≥1400px) */
+@media (min-width: 1400px) {
+}

@@ -1,0 +1,168 @@
+.crew {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("../../../public/crew/background-crew-mobile.jpg");
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+  animation: fadeIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+.crew-container {
+  padding: 2.4rem;
+  padding-top: calc(8.8rem + 2.4rem);
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4rem;
+}
+
+.crew-heading__title {
+  text-align: center;
+  font-size: 1.6rem;
+  color: var(--primary-white);
+  letter-spacing: 15%;
+  font-family: "Barlow", sans-serif;
+  font-weight: normal;
+}
+
+.crew-info {
+  padding-top: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  text-align: center;
+}
+
+.crew-position {
+  font-size: 1.8rem;
+  font-weight: normal;
+  font-family: "Bellefair", sans-serif;
+  color: var(--primary-white);
+  text-transform: uppercase;
+}
+
+.crew-name {
+  font-size: 2.4rem;
+  font-weight: normal;
+  font-family: "Bellefair", sans-serif;
+  color: var(--primary-white);
+  text-transform: uppercase;
+}
+
+.crew-desc {
+  font-size: 1.5rem;
+  font-family: "Barlow", sans-serif;
+  line-height: 180%;
+  color: var(--primary-blue-300);
+}
+
+.dot-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.6rem;
+}
+
+.dot {
+  border: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background-color: #979797;
+  transition: linear 0.5s;
+}
+
+.dot.active {
+  background-color: var(--primary-white);
+}
+
+.crew-image {
+  margin: 0 auto;
+}
+
+.crew-image img {
+  height: 34rem;
+}
+
+/* Small (sm) - Phones ngang (≥576px) */
+@media (min-width: 576px) {
+  .crew {
+    background-image: url("../../../public/crew/background-crew-tablet.jpg");
+    height: 100%;
+  }
+
+  .crew-container {
+    padding: 4rem;
+    padding-top: calc(8.8rem + 4rem);
+  }
+
+  .crew-heading__title {
+    font-size: 2rem;
+  }
+
+  .crew-position {
+    font-size: 2.4rem;
+  }
+
+  .crew-name {
+    font-size: 4rem;
+  }
+
+  .crew-desc {
+    font-size: 1.6rem;
+  }
+
+  .crew-image img {
+    height: 56rem;
+  }
+}
+
+/* Medium (md) - Tablets (≥768px) */
+@media (min-width: 768px) {
+  .crew-heading__title {
+    text-align: start;
+  }
+}
+
+/* Large (lg) - Desktops nhỏ (≥992px) */
+@media (min-width: 992px) {
+  .crew {
+    background-image: url("../../../public/crew/background-crew-desktop.jpg");
+  }
+
+  .crew-info {
+    text-align: start;
+    justify-content: center;
+    gap: 4rem;
+  }
+
+  .crew-position {
+    font-size: 3.2rem;
+  }
+
+  .crew-name {
+    font-size: 5.6rem;
+  }
+
+  .crew-desc {
+    font-size: 1.8rem;
+  }
+
+  .crew-image img {
+    height: 67.6rem;
+  }
+
+  .dot-container {
+    justify-content: start;
+    padding-bottom: 4rem;
+  }
+}
+
+/* Extra Large (xl) - Desktops lớn (≥1200px) */
+@media (min-width: 1200px) {
+}
+/* Extra Extra Large (xxl) - Màn hình lớn (≥1400px) */
+@media (min-width: 1400px) {
+}
+

@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../ip-address-tracker-master"
+		},
+		{
+			"path": "../../../../../manage-landing-page-master"
+		},
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../../../Redux"
+		}
+	],
+	"settings": {
+		"editor.formatOnSave": true,
+		"liveServer.settings.multiRootWorkspaceName": "manage-landing-page-master"
+	}
+}

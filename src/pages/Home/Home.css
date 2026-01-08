@@ -1,0 +1,141 @@
+.home {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("../../../public/home/background-home-mobile.jpg");
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  animation: fadeIn 0.8s ease-in-out forwards;
+}
+
+.main-content {
+  padding: 12.8rem 4rem;
+  padding-top: calc(8.8rem + 12.8rem); /* Header height + original padding */
+  color: var(--primary-white);
+  align-items: center;
+  justify-items: center;
+  min-height: 100vh;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 2.4rem;
+  height: 29.4rem;
+}
+
+.home-subtitle {
+  color: var(--primary-blue-300);
+  font-size: 1.6rem;
+  line-height: normal;
+  font-family: "Bellefair", sans-serif;
+}
+
+.home-title {
+  text-transform: uppercase;
+  font-family: "Bellefair";
+  font-size: 8rem;
+  line-height: auto;
+  font-weight: normal;
+}
+
+.desc {
+  color: var(--primary-blue-300);
+  font-size: 1.5rem;
+  line-height: 180%;
+}
+
+.content-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.explore-btn {
+  width: 14.4rem;
+  height: 14.4rem;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.8rem;
+  font-family: "Bellefair", sans-serif;
+  text-transform: uppercase;
+  transition: ease 0.5s;
+}
+
+.explore-btn:hover {
+  box-shadow: 0 0 10px 80px rgba(35, 37, 46, 0.7);
+  transform: scale(1.05);
+}
+
+/* Small (sm) - Phones ngang (≥576px) */
+@media (min-width: 576px) {
+  .home {
+    background-image: url("../../../public/home/background-home-tablet.jpg");
+  }
+}
+
+/* Medium (md) - Tablets (≥768px) */
+@media (min-width: 768px) {
+  .main-content {
+    padding-top: calc(9.6rem + 12.8rem); /* Header height (tablet) + original padding */
+    height: 100%;  
+  }
+
+  .home-subtitle {
+    font-size: 2.8rem;
+    line-height: auto;
+  }
+
+  .home-title {
+    font-size: 14.4rem;
+  }
+
+  .desc {
+    font-size: 1.6rem;
+  }
+
+  .explore-btn {
+    width: 20.2rem;
+    height: 20.2rem;
+  }
+
+  .explore-btn:hover {
+    box-shadow: 0 0 10px 40px rgba(35, 37, 46, 0.7);
+  }
+}
+
+/* Large (lg) - Desktops nhỏ (≥992px) */
+@media (min-width: 992px) {
+  .home {
+    background-image: url("../../../public/home/background-home-desktop.jpg");
+  }
+
+  .main-content {
+    padding-top: calc(9.6rem + 12.8rem); /* Header height (desktop) + original padding */
+    justify-items: start;
+  }
+
+  .content {
+    text-align: start;
+  }
+
+  .content-btn {
+    justify-self: end;
+    align-self: center;
+  }
+
+  .explore-btn {
+    width: 27.2rem;
+    height: 27.2rem;
+  }
+}
+
+/* Extra Large (xl) - Desktops lớn (≥1200px) */
+@media (min-width: 1200px) {
+}
+
+/* Extra Extra Large (xxl) - Màn hình lớn (≥1400px) */
+@media (min-width: 1400px) {
+}

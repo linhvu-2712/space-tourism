@@ -1,0 +1,206 @@
+.destination {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("../../../public/destination/background-destination-mobile.jpg");
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+  animation: fadeIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+.dest-container {
+  padding: 2.4rem;
+  padding-top: calc(8.8rem + 2.4rem);
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4rem;
+}
+
+.dest-heading__title {
+  color: var(--primary-white);
+  font-family: "Barlow", sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 15%;
+  text-align: center;
+  font-weight: normal;
+}
+
+.title-number {
+  font-weight: bold;
+  color: #585a62;
+  margin-right: 2.4rem;
+}
+
+.image-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+.dest-image {
+  width: 15rem;
+  height: 15rem;
+}
+
+.dest-list {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  list-style: none;
+  font-family: "Barlow", sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 15%;
+  text-transform: uppercase;
+  color: var(--primary-white);
+  gap: 3.2rem;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  color: var(--primary-blue-300);
+  font-size: 1.4rem;
+  font-weight: normal;
+  font-family: "Barlow", sans-serif;
+  cursor: pointer;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.tab-btn.active {
+  border-color: var(--primary-white);
+  color: var(--primary-white);
+}
+
+.dest-info {
+  display: flex;
+  flex-direction: column;
+  color: var(--primary-white);
+  text-align: center;
+  gap: 2.4rem;
+}
+
+.dest-title {
+  font-size: 5.6rem;
+  font-family: "Bellefair", sans-serif;
+  font-weight: normal;
+}
+
+.dest-desc {
+  color: var(--primary-blue-300);
+  font-size: 1.5rem;
+  line-height: 180%;
+  font-family: "Barlow", sans-serif;
+}
+
+.dest-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.dest-stats__title {
+  font-size: 1.4rem;
+  font-family: "Barlow", sans-serif;
+  color: var(--primary-blue-300);
+  letter-spacing: 0.2rem;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.dest-stats__desc {
+  font-size: 2.8rem;
+  font-family: "Bellefair", sans-serif;
+  font-weight: normal;
+}
+
+/* Small (sm) - Phones ngang (≥576px) */
+@media (min-width: 576px) {
+  .destination {
+    background-image: url("../../../public/destination/background-destination-tablet.jpg");
+    height: 100%;
+  }
+}
+
+/* Medium (md) - Tablets (≥768px) */
+@media (min-width: 768px) {
+  .dest-heading__title {
+    text-align: start;
+    font-size: 2rem;
+  }
+
+  .dest-image {
+    width: 30rem;
+    height: 30rem;
+  }
+
+  .dest-container {
+    padding: 4rem;
+    padding-top: calc(8.8rem + 4rem);
+    gap: 3.2rem;
+  }
+
+  .dest-stats {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 2.4rem;
+  }
+}
+
+/* Large (lg) - Desktops nhỏ (≥992px) */
+@media (min-width: 992px) {
+  .destination {
+    background-image: url("../../../public/destination/background-destination-desktop.jpg");
+  }
+
+  .dest-image {
+    width: 35rem;
+    height: 35rem;
+  }
+
+  .dest-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .dest-info {
+    text-align: start;
+  }
+
+  .dest-list {
+    justify-content: flex-start;
+  }
+
+  .tab-btn {
+    font-size: 1.6rem;
+  }
+
+  .dest-title {
+    font-size: 9.6rem;
+  }
+
+  .dest-desc {
+    font-size: 1.8rem;
+  }
+}
+
+/* Extra Large (xl) - Desktops lớn (≥1200px) */
+@media (min-width: 1200px) {
+  .dest-image {
+    width: 48rem;
+    height: 48rem;
+  }
+}
+
+/* Extra Extra Large (xxl) - Màn hình lớn (≥1400px) */
+@media (min-width: 1400px) {
+}
+
+
